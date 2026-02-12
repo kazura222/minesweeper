@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷 - Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>💣 扫雷</h1>
+            <div class="difficulty-selector">
+                <button class="diff-btn active" data-level="beginner">初级</button>
+                <button class="diff-btn" data-level="intermediate">中级</button>
+                <button class="diff-btn" data-level="expert">高级</button>
+            </div>
+        </header>
+        
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="icon">💣</span>
+                <span id="mine-count">10</span>
+            </div>
+            <button id="reset-btn" class="reset-btn">😊</button>
+            <div class="status-item">
+                <span class="icon">⏱️</span>
+                <span id="timer">000</span>
+            </div>
+        </div>
+        
+        <div class="board-container">
+            <div id="game-board" class="game-board"></div>
+        </div>
+        
+        <div class="instructions">
+            <p>🖱️ 左键揭开 · 🚩 右键标记 · 🖱️🖱️ 双击快速揭开</p>
+        </div>
+    </div>
+    
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-icon" id="result-icon">🎉</div>
+            <h2 id="result-title">恭喜胜利！</h2>
+            <p id="result-message">用时 45 秒</p>
+            <button id="play-again-btn" class="btn-primary">再玩一次</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
